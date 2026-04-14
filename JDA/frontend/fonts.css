@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'Rothefight';
+    src: url('fonts/ROTHEFIGHT.otf');
+}
+.Rothefight {
+    font-family: 'Rothefight';
+}
+
+@font-face {
+    font-family: 'mandem';
+    src: url('fonts/Victory\ Striker\ Sans\ Demo.otf');
+}
+
+.mandem{
+    font-family: 'mandem';
+
+}
+
+.roman{
+    font-family:'Times New Roman', Times, serif ;
+}
+
+.cool{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
